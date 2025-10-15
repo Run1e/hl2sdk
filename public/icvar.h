@@ -86,6 +86,7 @@ public:
     virtual void unk5() = 0;
     virtual void unk6() = 0;
     virtual void unk7() = 0;
+    virtual void unk8() = 0;
     virtual ConVar* GetConVar(ConVarHandle handle) = 0;
 
     // Register, unregister commands
